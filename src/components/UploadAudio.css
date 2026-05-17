@@ -1,0 +1,279 @@
+.upload-audio-container {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 26px;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 24px;
+  box-shadow: 0 22px 50px rgba(15, 23, 42, 0.08);
+  color: #0f172a;
+}
+
+.upload-audio-container h2 {
+  font-size: 1.95rem;
+  margin-bottom: 18px;
+  letter-spacing: -0.03em;
+}
+
+.upload-audio-container h3 {
+  margin-bottom: 14px;
+  font-size: 1.08rem;
+  color: #334155;
+}
+
+.recorder-section,
+.import-section,
+.file-preview,
+.transcription-result {
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 18px;
+  padding: 22px;
+  margin-top: 18px;
+}
+
+.recorder-section {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.recorder-section button,
+.actions button,
+.import-section input {
+  transition: all 0.2s ease;
+}
+
+.recorder-section button,
+.actions button {
+  min-width: 150px;
+  border: none;
+  border-radius: 14px;
+  padding: 12px 18px;
+  font-size: 0.98rem;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.recorder-section button:first-of-type {
+  background: #2563eb;
+  color: #ffffff;
+}
+
+.recorder-section button:last-of-type {
+  background: #f97316;
+  color: #ffffff;
+}
+
+.recorder-section button:disabled,
+.actions button:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+  box-shadow: none;
+}
+
+.import-section {
+  display: grid;
+  gap: 12px;
+  align-items: center;
+  justify-items: center;
+  text-align: center;
+}
+
+.file-upload-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  max-width: 320px;
+  padding: 14px 20px;
+  background: linear-gradient(135deg, #2563eb 0%, #0f766e 100%);
+  color: #ffffff;
+  border-radius: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  border: none;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.3s ease;
+  box-shadow: 0 12px 30px rgba(15, 23, 42, 0.12);
+}
+
+.file-upload-button:hover {
+  transform: translateY(-1px);
+  background: linear-gradient(135deg, #1d4ed8 0%, #0f766e 100%);
+}
+
+.import-section input {
+  display: none;
+}
+
+.file-preview {
+  display: grid;
+  gap: 14px;
+}
+
+.file-preview p {
+  margin: 0;
+  color: #334155;
+  font-size: 0.98rem;
+}
+
+.file-preview audio {
+  width: 100%;
+  border-radius: 14px;
+  background: #eef2ff;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 10px;
+}
+
+.actions button:first-child {
+  background: #0f766e;
+  color: #ffffff;
+}
+
+.actions button {
+  flex: 1 1 160px;
+}
+
+.btn-delete {
+  background: #ef4444;
+  color: #ffffff;
+}
+
+.actions button:hover:not(:disabled) {
+  transform: translateY(-1px);
+  box-shadow: 0 14px 28px rgba(15, 23, 42, 0.14);
+}
+
+.transcription-result {
+  background: #eef2ff;
+  border-color: #c7d2fe;
+}
+
+.transcription-result p {
+  margin: 0;
+  color: #0f172a;
+  line-height: 1.75;
+  font-size: 1rem;
+}
+
+@media (max-width: 768px) {
+  .upload-audio-container {
+    padding: 16px;
+    border-radius: 16px;
+    max-width: 100%;
+  }
+
+  .upload-audio-container h2 {
+    font-size: 1.5rem;
+    margin-bottom: 14px;
+  }
+
+  .upload-audio-container h3 {
+    font-size: 1rem;
+    margin-bottom: 10px;
+  }
+
+  .recorder-section,
+  .import-section,
+  .file-preview,
+  .transcription-result,
+  .actions {
+    flex-direction: column;
+    align-items: stretch;
+    border-radius: 12px;
+    padding: 16px;
+    margin-top: 12px;
+  }
+
+  .recorder-section button,
+  .actions button,
+  .import-section input {
+    width: 100%;
+    min-height: 44px;
+    font-size: 14px;
+  }
+
+  .recorder-section {
+    gap: 10px;
+  }
+
+  .upload-area {
+    min-height: 150px;
+    padding: 20px 16px;
+  }
+
+  .upload-icon {
+    font-size: 36px;
+  }
+
+  textarea {
+    font-size: 16px;
+    min-height: 120px;
+    padding: 12px;
+  }
+}
+
+@media (max-width: 480px) {
+  .upload-audio-container {
+    padding: 12px;
+    border-radius: 12px;
+  }
+
+  .upload-audio-container h2 {
+    font-size: 1.25rem;
+    margin-bottom: 12px;
+  }
+
+  .upload-audio-container h3 {
+    font-size: 0.95rem;
+    margin-bottom: 8px;
+  }
+
+  .recorder-section,
+  .import-section,
+  .file-preview,
+  .transcription-result,
+  .actions {
+    padding: 12px;
+    border-radius: 8px;
+    margin-top: 10px;
+    gap: 8px;
+  }
+
+  .recorder-section button,
+  .actions button,
+  .import-section input {
+    min-height: 40px;
+    font-size: 13px;
+    padding: 8px;
+  }
+
+  .upload-area {
+    min-height: 120px;
+    padding: 15px 12px;
+    border-radius: 8px;
+  }
+
+  .upload-icon {
+    font-size: 28px;
+    margin-bottom: 10px;
+  }
+
+  .file-info,
+  .transcription-result {
+    font-size: 13px;
+  }
+
+  textarea {
+    font-size: 16px;
+    min-height: 100px;
+    padding: 10px;
+  }
+}
